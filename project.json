@@ -1,0 +1,22 @@
+{
+  "overview": "A competitive-exam style interactive MCQ test covering Buddhist history with 118 questions across 10 sections. Questions are drawn from a master Q&A PDF and converted into clickable multiple-choice format.",
+  "features": [
+    "118 MCQ questions across 10 sections of Buddhist history",
+    "Clickable options with instant correct/wrong feedback",
+    "Bracketed clarifications revealed only after selecting the right answer",
+    "Original PDF serial numbers preserved exactly",
+    "Score tracker and section dividers",
+    "Competitive exam style clean UI"
+  ],
+  "category": "education",
+  "tags": [
+    "buddhism",
+    "history",
+    "mcq",
+    "competitive-exam",
+    "quiz",
+    "ssc",
+    "test-prep"
+  ],
+  "last_updated": "2026-04-16T14:09:58.919Z"
+}
